@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CHEEZY — Guess the Movie</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Monospace pixel-ish font; fallback to system monospaced -->
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <main id="app" class="crt">
+    <header class="logo-row">
+      <div class="logo-pixel">CHEEZY</div>
+      <div class="sub">Um jogo diário — adivinhe o filme</div>
+    </header>
+
+    <section class="game-panel">
+      <div id="cliche" class="cliche">Carregando descrição do dia...</div>
+
+      <form id="guess-form" autocomplete="off" novalidate>
+        <label for="guess-input" class="sr-only">Seu palpite</label>
+        <input id="guess-input" name="guess" type="text" placeholder="Digite o título do filme" maxlength="120" autofocus />
+        <button id="submit-btn" type="submit" class="btn">Enviar</button>
+      </form>
+
+      <div class="status-row">
+        <div id="attempts">Tentativas: <span id="tries-left">6</span></div>
+        <div id="progress">Progresso: <span id="guesses-count">0</span>/6</div>
+      </div>
+
+      <div id="hints" class="hints">
+        <!-- Pistas serão renderizadas aqui -->
+      </div>
+
+      <div id="message" class="retro-message"></div>
+
+      <div class="controls">
+        <button id="share-btn" class="btn" disabled>Compartilhar Resultado</button>
+        <button id="reset-btn" class="btn secondary">Reiniciar (apenas dev)</button>
+      </div>
+
+      <footer class="credits">
+        <small>Estética: retrô / terminal • Progresso salvo localmente • Jogo diário</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="assets/js/ui.js" type="module"></script>
+    <script src="assets/js/gameLogic.js" type="module"></script>
+    <script src="assets/js/daily.js" type="module"></script>
+    <script src="assets/js/storage.js" type="module"></script>
+    <script src="assets/js/main.js" type="module"></script>
+</body>
+
+</body>
+</html>

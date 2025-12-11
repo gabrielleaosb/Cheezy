@@ -1,0 +1,473 @@
+[
+  {
+    "title": "Titanic",
+    "cliche": "Um casal improvável se apaixona em um transporte gigante destinado ao desastre.",
+    "emojis": "🚢❄️💔",
+    "object": "Colar brilhante",
+    "vagueWord": "Destino",
+    "vaguePlot": "Dois desconhecidos encontram amor antes de encarar uma tragédia molhada.",
+    "year": "1997"
+  },
+  {
+    "title": "The Matrix",
+    "cliche": "Um sujeito descobre que o mundo não é exatamente o que parece.",
+    "emojis": "💊🕶️💻",
+    "object": "Óculos escuros",
+    "vagueWord": "Despertar",
+    "vaguePlot": "O herói percebe que vive em uma simulação e precisa aprender a chutá-la.",
+    "year": "1999"
+  },
+  {
+    "title": "Inception",
+    "cliche": "Um time invade lugares onde ninguém deveria entrar: a mente humana.",
+    "emojis": "🌀💤🏙️",
+    "object": "Pião",
+    "vagueWord": "Sonho",
+    "vaguePlot": "Profissionais especializados entram em sonhos para colocar ideias na cabeça das pessoas.",
+    "year": "2010"
+  },
+  {
+    "title": "Jurassic Park",
+    "cliche": "Um parque temático resolve trazer de volta criaturas que claramente deveriam continuar extintas.",
+    "emojis": "🦖⚡🏃",
+    "object": "Fóssil",
+    "vagueWord": "Caos",
+    "vaguePlot": "Animais enormes criados em laboratório testam a eficiência das cercas elétricas.",
+    "year": "1993"
+  },
+  {
+    "title": "The Lion King",
+    "cliche": "Um jovem príncipe precisa encontrar seu lugar no ciclo da vida.",
+    "emojis": "🦁🌅👑",
+    "object": "Rocha alta",
+    "vagueWord": "Herança",
+    "vaguePlot": "Filho precisa assumir o trono após drama familiar envolvendo um tio suspeito.",
+    "year": "1994"
+  },
+  {
+    "title": "Star Wars",
+    "cliche": "Um grupo rebelde tenta derrubar um império com problemas de gestão.",
+    "emojis": "✨⚔️🚀",
+    "object": "Sabre de luz",
+    "vagueWord": "Força",
+    "vaguePlot": "Um jovem agricultor descobre poderes especiais e luta contra um vilão mascarado.",
+    "year": "1977"
+  },
+  {
+    "title": "Back to the Future",
+    "cliche": "Um garoto e um cientista maluquinho fazem bagunça na linha do tempo.",
+    "emojis": "🚗⚡⌚",
+    "object": "Carro modificado",
+    "vagueWord": "Tempo",
+    "vaguePlot": "Protagonista viaja no tempo e precisa garantir que seus pais se conheçam.",
+    "year": "1985"
+  },
+  {
+    "title": "Avatar",
+    "cliche": "Um soldado visita um mundo alienígena e fica dividido entre dois lados.",
+    "emojis": "🌌💙🌱",
+    "object": "Corpo emprestado",
+    "vagueWord": "Conexão",
+    "vaguePlot": "Herói assume forma diferente para se infiltrar em moradores locais e muda de lado.",
+    "year": "2009"
+  },
+  {
+    "title": "The Avengers",
+    "cliche": "Um grupo de pessoas com habilidades diversas precisa trabalhar em equipe.",
+    "emojis": "🛡️⚡🕷️",
+    "object": "Torre futurista",
+    "vagueWord": "União",
+    "vaguePlot": "Heróis improváveis enfrentam ameaça alienígena enquanto aprendem a conviver.",
+    "year": "2012"
+  },
+  {
+    "title": "Toy Story",
+    "cliche": "Objetos inanimados têm emoções mais intensas do que muita gente.",
+    "emojis": "🤠🧸🚀",
+    "object": "Caixa de brinquedos",
+    "vagueWord": "Amizade",
+    "vaguePlot": "Brinquedos entram em crise quando um novo favorito aparece.",
+    "year": "1995"
+  },
+
+  {
+    "title": "Forrest Gump",
+    "cliche": "Um sujeito simples vive grandes eventos sem perceber sua própria importância.",
+    "emojis": "🏃🍫🇺🇸",
+    "object": "Caixa de chocolates",
+    "vagueWord": "Destino",
+    "vaguePlot": "Homem gentil acaba influenciando diversas épocas enquanto tenta reencontrar seu amor.",
+    "year": "1994"
+  },
+
+  {
+    "title": "Interstellar",
+    "cliche": "Humanidade tenta resolver seus problemas viajando por lugares impossíveis.",
+    "emojis": "🚀🌌⏳",
+    "object": "Relógio",
+    "vagueWord": "Gravidade",
+    "vaguePlot": "Exploradores deixam a Terra buscando um novo lar enquanto lidam com tempo imprevisível.",
+    "year": "2014"
+  },
+
+  {
+    "title": "Finding Nemo",
+    "cliche": "Pai superprotetor atravessa o oceano por seu filho.",
+    "emojis": "🐠🌊🔍",
+    "object": "Máscara de mergulho",
+    "vagueWord": "Procura",
+    "vaguePlot": "Peixe tímido enfrenta desafios marítimos para reencontrar a família.",
+    "year": "2003"
+  },
+
+  {
+    "title": "Shrek",
+    "cliche": "Um herói mal-humorado se envolve numa aventura que ele nunca pediu.",
+    "emojis": "👹🐴👑",
+    "object": "Pântano",
+    "vagueWord": "Aceitação",
+    "vaguePlot": "Criatura verde precisa resgatar alguém para recuperar sua casa.",
+    "year": "2001"
+  },
+
+  {
+    "title": "The Godfather",
+    "cliche": "Uma família muito tradicional resolve conflitos de um jeito pouco amigável.",
+    "emojis": "🍝💼🔫",
+    "object": "Rosa vermelha",
+    "vagueWord": "Poder",
+    "vaguePlot": "Herdeiro relutante entra no negócio da família após crise inesperada.",
+    "year": "1972"
+  },
+
+  {
+    "title": "Rocky",
+    "cliche": "Um azarão tenta provar seu valor em um grande desafio.",
+    "emojis": "🥊🎶🏃",
+    "object": "Luvas de boxe",
+    "vagueWord": "Superação",
+    "vaguePlot": "Lutador comum ganha chance de enfrentar o campeão e corre muito em escadas.",
+    "year": "1976"
+  },
+
+  {
+    "title": "The Dark Knight",
+    "cliche": "Um vigilante mascarado enfrenta um vilão que só quer caos.",
+    "emojis": "🦇🃏🌃",
+    "object": "Máscara preta",
+    "vagueWord": "Dualidade",
+    "vaguePlot": "Herói tenta manter a ordem em cidade tomada por crime e loucura.",
+    "year": "2008"
+  },
+
+  {
+    "title": "Frozen",
+    "cliche": "Irmãs com conflitos familiares afetam o clima inteiro.",
+    "emojis": "❄️👭⛄",
+    "object": "Floco de neve",
+    "vagueWord": "Soltura",
+    "vaguePlot": "Poderes congelantes saem do controle e colocam o reino em risco.",
+    "year": "2013"
+  },
+
+  {
+    "title": "Moana",
+    "cliche": "Uma jovem determinada embarca numa jornada marítima para salvar seu povo.",
+    "emojis": "🌊⛵🔥",
+    "object": "Coração brilhante",
+    "vagueWord": "Chamado",
+    "vaguePlot": "Aventureira segue o oceano em missão de restauração.",
+    "year": "2016"
+  },
+
+  {
+    "title": "Jaws",
+    "cliche": "Uma praia tranquila descobre que talvez não devesse entrar no mar.",
+    "emojis": "🦈🚫🌊",
+    "object": "Barco pequeno",
+    "vagueWord": "Medo",
+    "vaguePlot": "Autoridades tentam parar criatura gigante com muitos dentes.",
+    "year": "1975"
+  },
+
+  
+  {
+    "title": "Ghostbusters",
+    "cliche": "Um grupo excêntrico arruma empregos nada convencionais.",
+    "emojis": "👻🚫🔋",
+    "object": "Mochila de prótons",
+    "vagueWord": "Caça",
+    "vaguePlot": "Cientistas param entidades sobrenaturais com tecnologia improvisada.",
+    "year": "1984"
+  },
+
+  {
+    "title": "Indiana Jones",
+    "cliche": "Professor aventureiro corre de perigos antigos demais para serem mexidos.",
+    "emojis": "🪨🏺🗺️",
+    "object": "Chapéu",
+    "vagueWord": "Exploração",
+    "vaguePlot": "Arqueólogo enfrenta armadilhas e vilões em busca de relíquias lendárias.",
+    "year": "1981"
+  },
+
+  {
+    "title": "The Terminator",
+    "cliche": "Um visitante do futuro chega com intenções nada amigáveis.",
+    "emojis": "🤖🔥⏳",
+    "object": "Jaqueta de couro",
+    "vagueWord": "Destino",
+    "vaguePlot": "Máquina vinda do futuro tenta eliminar pessoa importante antes de nascer.",
+    "year": "1984"
+  },
+
+  {
+    "title": "Die Hard",
+    "cliche": "Policial enfrenta um prédio inteiro de problemas sem reforços.",
+    "emojis": "🔫🏢💥",
+    "object": "Walkie-talkie",
+    "vagueWord": "Resgate",
+    "vaguePlot": "Homem tenta salvar reféns enquanto solta frases de efeito.",
+    "year": "1988"
+  },
+
+  {
+    "title": "The Hunger Games",
+    "cliche": "Jovens participam de competição nada saudável.",
+    "emojis": "🏹🔥🎯",
+    "object": "Broche de pássaro",
+    "vagueWord": "Revolta",
+    "vaguePlot": "Heroína é forçada a lutar por sobrevivência em reality mortal.",
+    "year": "2012"
+  },
+
+  {
+    "title": "Mad Max: Fury Road",
+    "cliche": "Pessoas dirigem carros insanos no deserto por motivos importantes.",
+    "emojis": "🚚🔥🌵",
+    "object": "Volante modificado",
+    "vagueWord": "Fuga",
+    "vaguePlot": "Guerreiros atravessam o deserto em alta velocidade em busca de liberdade.",
+    "year": "2015"
+  },
+
+  {
+    "title": "Pirates of the Caribbean",
+    "cliche": "Marinheiros excêntricos lidam com maldições e rum.",
+    "emojis": "🏴‍☠️⚓🍹",
+    "object": "Bússola estranha",
+    "vagueWord": "Aventura",
+    "vaguePlot": "Piratas enfrentam criaturas sobrenaturais enquanto negociam aliados duvidosos.",
+    "year": "2003"
+  },
+
+  {
+    "title": "Up",
+    "cliche": "Um idoso e um menino vivem viagem fora do comum.",
+    "emojis": "🎈🏠🌈",
+    "object": "Casa flutuante",
+    "vagueWord": "Memória",
+    "vaguePlot": "Viúvo decide realizar sonho antigo voando para longe de tudo.",
+    "year": "2009"
+  },
+
+  {
+    "title": "Monsters, Inc.",
+    "cliche": "Criaturas assustadoras descobrem novas formas de energia.",
+    "emojis": "👁️🐱‍👤🎉",
+    "object": "Porta colorida",
+    "vagueWord": "Mudança",
+    "vaguePlot": "Colegas de trabalho convivem com uma criança que não deveria estar ali.",
+    "year": "2001"
+  },
+
+  {
+    "title": "Coco",
+    "cliche": "Um garoto cruza fronteiras espirituais em busca de suas raízes.",
+    "emojis": "💀🎸🌼",
+    "object": "Violão",
+    "vagueWord": "Família",
+    "vaguePlot": "Jovem visita outro plano para descobrir segredo do passado.",
+    "year": "2017"
+  },
+
+  {
+    "title": "Mulan",
+    "cliche": "Jovem corajosa assume identidade inesperada para proteger quem ama.",
+    "emojis": "⚔️🔥🐉",
+    "object": "Espada",
+    "vagueWord": "Coragem",
+    "vaguePlot": "Protagonista enfrenta exército invasor após substituir alguém próximo.",
+    "year": "1998"
+  },
+
+  {
+    "title": "The Lord of the Rings",
+    "cliche": "Um grupo improvável precisa destruir algo muito inconveniente.",
+    "emojis": "💍🔥🌋",
+    "object": "Anel brilhante",
+    "vagueWord": "Jornada",
+    "vaguePlot": "Aventureiros viajaram por terras perigosas para se livrar de objeto poderoso.",
+    "year": "2001"
+  },
+
+  {
+    "title": "Harry Potter",
+    "cliche": "Um garoto descobre que tem poderes depois de viver normalmente.",
+    "emojis": "🪄🧹🦉",
+    "object": "Varinha",
+    "vagueWord": "Magia",
+    "vaguePlot": "Jovem frequenta escola especial e enfrenta figura sombria.",
+    "year": "2001"
+  },
+
+  {
+    "title": "The Social Network",
+    "cliche": "Universitários criam algo que muda o mundo… e brigam muito no processo.",
+    "emojis": "💻👥📱",
+    "object": "Laptop",
+    "vagueWord": "Conexões",
+    "vaguePlot": "Amigos viram rivais enquanto constroem uma grande plataforma online.",
+    "year": "2010"
+  },
+
+  {
+    "title": "La La Land",
+    "cliche": "Dois artistas tentam equilibrar carreira e romance.",
+    "emojis": "💃🎹🌆",
+    "object": "Sapatos de dança",
+    "vagueWord": "Sonhos",
+    "vaguePlot": "Casal enfrenta dilemas entre amor e ambições em cidade iluminada.",
+    "year": "2016"
+  },
+
+  {
+    "title": "The Notebook",
+    "cliche": "Casal vive história que derrete corações e lenços.",
+    "emojis": "❤️📖🌧️",
+    "object": "Caderno antigo",
+    "vagueWord": "Memória",
+    "vaguePlot": "Romance marcado por lembranças que precisam ser reavivadas.",
+    "year": "2004"
+  },
+
+  {
+    "title": "The Princess Bride",
+    "cliche": "Um conto clássico cheio de romance, aventura e comentários espirituosos.",
+    "emojis": "🗡️⛵💘",
+    "object": "Espada",
+    "vagueWord": "Destino",
+    "vaguePlot": "Herdeiro improvável tenta reencontrar seu amor enfrentando vilões.",
+    "year": "1987"
+  },
+
+  {
+    "title": "Home Alone",
+    "cliche": "Uma criança leva o conceito de inventar armadilhas a outro nível.",
+    "emojis": "🎄🏠🪤",
+    "object": "Armadi lhas caseiras",
+    "vagueWord": "Proteção",
+    "vaguePlot": "Garoto defende casa de invasores com criatividade duvidosa.",
+    "year": "1990"
+  },
+
+  {
+    "title": "The Mask",
+    "cliche": "Um homem comum encontra um item que o transforma totalmente.",
+    "emojis": "🎭💚💥",
+    "object": "Máscara mágica",
+    "vagueWord": "Transformação",
+    "vaguePlot": "Timido ganha poderes cartunescos após achar objeto misterioso.",
+    "year": "1994"
+  },
+
+  {
+    "title": "Men in Black",
+    "cliche": "Agentes bem vestidos cuidam de problemas que ninguém pode saber.",
+    "emojis": "👽🕶️🔫",
+    "object": "Neuralizador",
+    "vagueWord": "Segredo",
+    "vaguePlot": "Dupla investiga criaturas escondidas entre humanos.",
+    "year": "1997"
+  },
+
+  {
+    "title": "Gladiator",
+    "cliche": "Um guerreiro busca justiça depois de perder tudo.",
+    "emojis": "⚔️🛡️🏛️",
+    "object": "Armadura",
+    "vagueWord": "Vingança",
+    "vaguePlot": "Soldado cai em desgraça e luta pela honra na arena.",
+    "year": "2000"
+  },
+
+  {
+    "title": "Inside Out",
+    "cliche": "As emoções de alguém fazem mais drama do que ela própria.",
+    "emojis": "😊😢😡",
+    "object": "Orbe colorido",
+    "vagueWord": "Sentimentos",
+    "vaguePlot": "Sensações disputam controle enquanto protagonista enfrenta mudanças.",
+    "year": "2015"
+  },
+
+  {
+    "title": "The Truman Show",
+    "cliche": "Um homem descobre que sua vida inteira é… diferente do que parece.",
+    "emojis": "📺🎭🔆",
+    "object": "Câmera escondida",
+    "vagueWord": "Realidade",
+    "vaguePlot": "Protagonista vive rotina perfeita demais para ser natural.",
+    "year": "1998"
+  },
+
+  {
+    "title": "Zootopia",
+    "cliche": "Cidade moderna, muitos estilos de vida — e um mistério para resolver.",
+    "emojis": "🦊🐰🕵️",
+    "object": "Arquivo secreto",
+    "vagueWord": "Preconceito",
+    "vaguePlot": "Policial inexperiente se junta a vigarista para desvendar conspiração.",
+    "year": "2016"
+  },
+
+  {
+    "title": "WALL-E",
+    "cliche": "Um robozinho apaixonado tenta arrumar o que sobrou da humanidade.",
+    "emojis": "🤖🌍🚀",
+    "object": "Planta",
+    "vagueWord": "Esperança",
+    "vaguePlot": "Sucateiro solitário descobre missão muito maior que sua programação.",
+    "year": "2008"
+  },
+
+  {
+    "title": "The Shawshank Redemption",
+    "cliche": "Homens presos encontram força na amizade e na esperança.",
+    "emojis": "⛓️📜🕊️",
+    "object": "Martelinho",
+    "vagueWord": "Liberdade",
+    "vaguePlot": "Detento pacato planeja saída improvável enquanto ajuda seu amigo.",
+    "year": "1994"
+  },
+
+  {
+    "title": "The Pursuit of Happyness",
+    "cliche": "Um pai luta muito para melhorar de vida junto com seu filho.",
+    "emojis": "👨‍👦💼🌧️",
+    "object": "Scanner portátil",
+    "vagueWord": "Persistência",
+    "vaguePlot": "Homem enfrenta dificuldades financeiras enquanto busca oportunidade.",
+    "year": "2006"
+  },
+
+  {
+    "title": "300",
+    "cliche": "Um bando de guerreiros musculosos enfrenta inimigos sem medo nenhum.",
+    "emojis": "🛡️⚔️🔥",
+    "object": "Escudo",
+    "vagueWord": "Honra",
+    "vaguePlot": "Exército pequeno tenta deter invasores gigantescos.",
+    "year": "2006"
+  }
+]
